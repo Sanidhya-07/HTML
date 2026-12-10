@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Project</title>
+    <style>
+        .logo {
+            display: flex;
+            align-items: center;
+            color: navy;
+        }
+
+        nav li {
+            display: inline;
+            font-size: large;
+            margin-right: 12px;
+        }
+
+        .our-services-images {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .our-services img {
+            width: 150px;
+            height: 100px;
+            border-radius: 10px;
+        }
+
+        iframe {
+            width: 500px;
+            height: 250px;
+            border: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+        <div class="logo">
+            <img src="images/8_1sasa11.jpg" alt="Logo" width="100" height="100">
+            <h1>LOGO</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero-content">
+            <h1 style="color: goldenrod;">Sanidhya Naik</h1>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero ipsam ducimus nam velit quibusdam quod,
+                porro, eveniet delectus, ratione doloremque laudantium quam assumenda! Eaque odio nobis ea, praesentium
+                totam incidunt error, earum vel est mollitia placeat in dolor ullam labore id maiores et cum animi.
+            </p>
+            <a href="https://github.com/Sanidhya-07/HTML">SEE WORK</a>
+            <a href="https://www.youtube.com/@SanidhyaNaik-s45">VISIT MY YOUTUBE</a>
+        </div>
+
+        <div class="hero-section-images">
+            <figure>
+                <img src="images/hero.jpg" alt="hero section image" height="300">
+                <figcaption>Sanidhya Naik</figcaption>
+            </figure>
+        </div>
+    </main>
+
+    <section id="about" class="about-section">
+        <h2 style="color: red;">About Sanidhya Naik</h2>
+
+        <div class="about-content">
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Autem asperiores in ipsa consequuntur alias
+                voluptate ratione labore. Quam reprehenderit saepe consequatur commodi, deleniti excepturi eius.
+            </p>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi, voluptatem possimus consequatur, ab odio
+                delectus ex voluptas harum, impedit perferendis omnis fuga vitae veritatis ipsam tenetur distinctio
+                exercitationem nisi perspiciatis totam itaque doloremque sed!
+            </p>
+        </div>
+
+        <div class="knowledge">
+            <h3 style="color: violet;">MY CODING KNOWLEDGE</h3>
+
+            <label for="html">HTML Code : </label>
+            <progress id="html" min="0" max="100" value="100"></progress>
+            <br>
+
+            <label for="css">CSS Code : </label>
+            <progress id="css" min="0" max="100" value="70"></progress>
+            <br>
+
+            <label for="js">JavaScript Code : </label>
+            <progress id="js" min="0" max="100" value="30"></progress>
+            <br>
+        </div>
+    </section>
+
+    <section id="services" class="our-services">
+        <h3 style="color: brown;">Our Services</h3>
+        <div class="our-services-images">
+            <figure>
+                <img src="images/service1.jpg" alt="Contact Service">
+                <figcaption>Contact Service</figcaption>
+            </figure>
+            <figure>
+                <img src="images/service2.jpg" alt="Web Service">
+                <figcaption>WEB Service</figcaption>
+            </figure>
+            <figure>
+                <img src="images/service3.jpg" alt="Promotion Service">
+                <figcaption>Promotion Service</figcaption>
+            </figure>
+            <figure>
+                <img src="images/service4.jpg" alt="Electrical Service">
+                <figcaption>Electrical Service</figcaption>
+            </figure>
+            <figure>
+                <img src="images/service5.jpg" alt="Blog Service">
+                <figcaption>Blog Service</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-us">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15286.127314081185!2d74.43976514568408!3d16.700295295187903!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc11d776466138b%3A0xe210b416fd84e708!2sJawaharnagar%2C%20Ichalkaranji%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1796907019477!5m2!1sen!2sin"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 My Company. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
